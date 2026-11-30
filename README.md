@@ -111,6 +111,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Arbaz-byte/PyPraxis/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Arbaz-byte/PyPraxis/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/Arbaz-byte/PyPraxis/tree/master/0295-find-median-from-data-stream) |
+| [0647-palindromic-substrings](https://github.com/Arbaz-byte/PyPraxis/tree/master/0647-palindromic-substrings) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -128,6 +129,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0300-longest-increasing-subsequence](https://github.com/Arbaz-byte/PyPraxis/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Arbaz-byte/PyPraxis/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0509-fibonacci-number) |
+| [0647-palindromic-substrings](https://github.com/Arbaz-byte/PyPraxis/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/Arbaz-byte/PyPraxis/tree/master/0746-min-cost-climbing-stairs) |
 ## String
 |  |
@@ -146,6 +148,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0242-valid-anagram](https://github.com/Arbaz-byte/PyPraxis/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Arbaz-byte/PyPraxis/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/Arbaz-byte/PyPraxis/tree/master/0424-longest-repeating-character-replacement) |
+| [0647-palindromic-substrings](https://github.com/Arbaz-byte/PyPraxis/tree/master/0647-palindromic-substrings) |
 ## Divide and Conquer
 |  |
 | ------- |
