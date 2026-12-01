@@ -58,6 +58,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0303-range-sum-query-immutable](https://github.com/Arbaz-byte/PyPraxis/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/Arbaz-byte/PyPraxis/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Arbaz-byte/PyPraxis/tree/master/0347-top-k-frequent-elements) |
+| [0416-partition-equal-subset-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/Arbaz-byte/PyPraxis/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Arbaz-byte/PyPraxis/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/Arbaz-byte/PyPraxis/tree/master/0621-task-scheduler) |
@@ -128,6 +129,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0213-house-robber-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Arbaz-byte/PyPraxis/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Arbaz-byte/PyPraxis/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/Arbaz-byte/PyPraxis/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/Arbaz-byte/PyPraxis/tree/master/0746-min-cost-climbing-stairs) |
@@ -400,6 +402,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Arbaz-byte/PyPraxis/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -420,4 +423,8 @@ Distributed under the MIT License. See the LICENSE file for more details.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Arbaz-byte/PyPraxis/tree/master/0005-longest-palindromic-substring) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
