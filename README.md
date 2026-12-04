@@ -395,6 +395,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -431,4 +432,8 @@ Distributed under the MIT License. See the LICENSE file for more details.
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0416-partition-equal-subset-sum) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
