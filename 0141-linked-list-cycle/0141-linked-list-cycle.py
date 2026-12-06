@@ -7,7 +7,7 @@
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
         single = double = head
-        while double and double.next:
+        while double and double.next is not None:
             single = single.next
             double = double.next.next
             if single is double:
