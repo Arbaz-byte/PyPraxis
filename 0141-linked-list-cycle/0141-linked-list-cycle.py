@@ -1,0 +1,16 @@
+# Definition for singly-linked list.
+# class ListNode:
+#     def __init__(self, x):
+#         self.val = x
+#         self.next = None
+
+class Solution:
+    def hasCycle(self, head: Optional[ListNode]) -> bool:
+        single = double = head
+        while double and double.next:
+            single = single.next
+            double = double.next.next
+            if single is double:
+                return True
+        return False
+        
