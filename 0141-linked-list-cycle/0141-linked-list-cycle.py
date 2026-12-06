@@ -7,12 +7,10 @@
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
         single = double = head
-        if head is None:
-            return False
         while double and double.next is not None:
             single = single.next
             double = double.next.next
-            if single is  double:
+            if single is double:
                 return True
         return False
         
