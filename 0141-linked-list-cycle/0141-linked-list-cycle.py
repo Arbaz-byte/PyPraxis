@@ -12,7 +12,7 @@ class Solution:
         while double and double.next is not None:
             single = single.next
             double = double.next.next
-            if single == double:
+            if single is  double:
                 return True
         return False
         
