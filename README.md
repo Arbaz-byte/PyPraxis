@@ -83,6 +83,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0133-clone-graph](https://github.com/Arbaz-byte/PyPraxis/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/Arbaz-byte/PyPraxis/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/Arbaz-byte/PyPraxis/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Arbaz-byte/PyPraxis/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/Arbaz-byte/PyPraxis/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Arbaz-byte/PyPraxis/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Arbaz-byte/PyPraxis/tree/master/0347-top-k-frequent-elements) |
@@ -229,6 +230,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Arbaz-byte/PyPraxis/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/Arbaz-byte/PyPraxis/tree/master/0155-min-stack) |
 | [0295-find-median-from-data-stream](https://github.com/Arbaz-byte/PyPraxis/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Arbaz-byte/PyPraxis/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -450,6 +452,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0023-merge-k-sorted-lists](https://github.com/Arbaz-byte/PyPraxis/tree/master/0023-merge-k-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/Arbaz-byte/PyPraxis/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/Arbaz-byte/PyPraxis/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
@@ -464,4 +467,8 @@ Distributed under the MIT License. See the LICENSE file for more details.
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Arbaz-byte/PyPraxis/tree/master/0023-merge-k-sorted-lists) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Arbaz-byte/PyPraxis/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
