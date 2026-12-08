@@ -112,6 +112,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0125-valid-palindrome](https://github.com/Arbaz-byte/PyPraxis/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Arbaz-byte/PyPraxis/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Arbaz-byte/PyPraxis/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Arbaz-byte/PyPraxis/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/Arbaz-byte/PyPraxis/tree/master/0295-find-median-from-data-stream) |
@@ -242,6 +243,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | ------- |
 | [0020-valid-parentheses](https://github.com/Arbaz-byte/PyPraxis/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Arbaz-byte/PyPraxis/tree/master/0032-longest-valid-parentheses) |
+| [0143-reorder-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Arbaz-byte/PyPraxis/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Arbaz-byte/PyPraxis/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/Arbaz-byte/PyPraxis/tree/master/0496-next-greater-element-i) |
@@ -402,6 +404,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Arbaz-byte/PyPraxis/tree/master/0021-merge-two-sorted-lists) |
+| [0143-reorder-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -446,6 +449,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0021-merge-two-sorted-lists](https://github.com/Arbaz-byte/PyPraxis/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/Arbaz-byte/PyPraxis/tree/master/0023-merge-k-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/Arbaz-byte/PyPraxis/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
