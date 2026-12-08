@@ -116,6 +116,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0283-move-zeroes](https://github.com/Arbaz-byte/PyPraxis/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/Arbaz-byte/PyPraxis/tree/master/0295-find-median-from-data-stream) |
 | [0647-palindromic-substrings](https://github.com/Arbaz-byte/PyPraxis/tree/master/0647-palindromic-substrings) |
+| [0876-middle-of-the-linked-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0876-middle-of-the-linked-list) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -446,6 +447,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0023-merge-k-sorted-lists](https://github.com/Arbaz-byte/PyPraxis/tree/master/0023-merge-k-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/Arbaz-byte/PyPraxis/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
