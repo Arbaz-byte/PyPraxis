@@ -32,6 +32,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0015-3sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/Arbaz-byte/PyPraxis/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0039-combination-sum) |
+| [0045-jump-game-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Arbaz-byte/PyPraxis/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/Arbaz-byte/PyPraxis/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Arbaz-byte/PyPraxis/tree/master/0051-n-queens) |
@@ -126,6 +127,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0005-longest-palindromic-substring](https://github.com/Arbaz-byte/PyPraxis/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Arbaz-byte/PyPraxis/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Arbaz-byte/PyPraxis/tree/master/0032-longest-valid-parentheses) |
+| [0045-jump-game-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Arbaz-byte/PyPraxis/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Arbaz-byte/PyPraxis/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Arbaz-byte/PyPraxis/tree/master/0070-climbing-stairs) |
@@ -221,6 +223,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Arbaz-byte/PyPraxis/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Arbaz-byte/PyPraxis/tree/master/0055-jump-game) |
 | [0621-task-scheduler](https://github.com/Arbaz-byte/PyPraxis/tree/master/0621-task-scheduler) |
 ## Sliding Window
