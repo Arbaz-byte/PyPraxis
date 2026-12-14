@@ -39,6 +39,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0053-maximum-subarray](https://github.com/Arbaz-byte/PyPraxis/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Arbaz-byte/PyPraxis/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Arbaz-byte/PyPraxis/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/Arbaz-byte/PyPraxis/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/Arbaz-byte/PyPraxis/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Arbaz-byte/PyPraxis/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arbaz-byte/PyPraxis/tree/master/0121-best-time-to-buy-and-sell-stock) |
