@@ -1,18 +1,15 @@
 class Solution:
     def eraseOverlapIntervals(self, intervals: list[list[int]]) -> int:
-        if not intervals:
-            return 0
-        
-        intervals.sort()
-        remove = 0
-        prevEnd = intervals[0][1]
 
-        for start, end in intervals[1:]:
-            if start >= prevEnd: # non-overlaping 
+        intervals.sort(key=lambda x : x[1]) # sort with end value 
+        kept = 0
+        prevEnd = float("-inf")
+
+        for start, end in intervals:
+            if start >= prevEnd: # non-overlaping
+                kept += 1
                 prevEnd = end
-            else:
-                remove += 1
-                prevEnd = min(prevEnd, end)
-        return remove 
+          
+        return len(intervals) - kept
         # Greedy O(nlogn) O(1)
         
