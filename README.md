@@ -64,6 +64,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0322-coin-change](https://github.com/Arbaz-byte/PyPraxis/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Arbaz-byte/PyPraxis/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0416-partition-equal-subset-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Arbaz-byte/PyPraxis/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/Arbaz-byte/PyPraxis/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Arbaz-byte/PyPraxis/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/Arbaz-byte/PyPraxis/tree/master/0621-task-scheduler) |
@@ -107,6 +108,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0242-valid-anagram](https://github.com/Arbaz-byte/PyPraxis/tree/master/0242-valid-anagram) |
 | [0295-find-median-from-data-stream](https://github.com/Arbaz-byte/PyPraxis/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Arbaz-byte/PyPraxis/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/Arbaz-byte/PyPraxis/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/Arbaz-byte/PyPraxis/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/Arbaz-byte/PyPraxis/tree/master/0973-k-closest-points-to-origin) |
 ## Two Pointers
@@ -144,6 +146,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0300-longest-increasing-subsequence](https://github.com/Arbaz-byte/PyPraxis/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Arbaz-byte/PyPraxis/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0416-partition-equal-subset-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Arbaz-byte/PyPraxis/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/Arbaz-byte/PyPraxis/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/Arbaz-byte/PyPraxis/tree/master/0746-min-cost-climbing-stairs) |
@@ -230,6 +233,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0055-jump-game](https://github.com/Arbaz-byte/PyPraxis/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/Arbaz-byte/PyPraxis/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/Arbaz-byte/PyPraxis/tree/master/0135-candy) |
+| [0435-non-overlapping-intervals](https://github.com/Arbaz-byte/PyPraxis/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/Arbaz-byte/PyPraxis/tree/master/0621-task-scheduler) |
 ## Sliding Window
 |  |
