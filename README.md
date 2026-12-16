@@ -77,6 +77,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0994-rotting-oranges](https://github.com/Arbaz-byte/PyPraxis/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/Arbaz-byte/PyPraxis/tree/master/1046-last-stone-weight) |
 | [1480-running-sum-of-1d-array](https://github.com/Arbaz-byte/PyPraxis/tree/master/1480-running-sum-of-1d-array) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Arbaz-byte/PyPraxis/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Hash Table
 |  |
 | ------- |
@@ -111,6 +112,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0435-non-overlapping-intervals](https://github.com/Arbaz-byte/PyPraxis/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/Arbaz-byte/PyPraxis/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/Arbaz-byte/PyPraxis/tree/master/0973-k-closest-points-to-origin) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Arbaz-byte/PyPraxis/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Two Pointers
 |  |
 | ------- |
@@ -126,6 +128,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0295-find-median-from-data-stream](https://github.com/Arbaz-byte/PyPraxis/tree/master/0295-find-median-from-data-stream) |
 | [0647-palindromic-substrings](https://github.com/Arbaz-byte/PyPraxis/tree/master/0647-palindromic-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/Arbaz-byte/PyPraxis/tree/master/0876-middle-of-the-linked-list) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Arbaz-byte/PyPraxis/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -189,6 +192,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0703-kth-largest-element-in-a-stream](https://github.com/Arbaz-byte/PyPraxis/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/Arbaz-byte/PyPraxis/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Arbaz-byte/PyPraxis/tree/master/1046-last-stone-weight) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Arbaz-byte/PyPraxis/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -211,6 +215,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0303-range-sum-query-immutable](https://github.com/Arbaz-byte/PyPraxis/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/Arbaz-byte/PyPraxis/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/Arbaz-byte/PyPraxis/tree/master/1480-running-sum-of-1d-array) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Arbaz-byte/PyPraxis/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Union-Find
 |  |
 | ------- |
@@ -235,6 +240,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0135-candy](https://github.com/Arbaz-byte/PyPraxis/tree/master/0135-candy) |
 | [0435-non-overlapping-intervals](https://github.com/Arbaz-byte/PyPraxis/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/Arbaz-byte/PyPraxis/tree/master/0621-task-scheduler) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Arbaz-byte/PyPraxis/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Sliding Window
 |  |
 | ------- |
