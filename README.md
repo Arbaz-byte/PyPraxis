@@ -190,6 +190,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0347-top-k-frequent-elements](https://github.com/Arbaz-byte/PyPraxis/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Arbaz-byte/PyPraxis/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Arbaz-byte/PyPraxis/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0743-network-delay-time](https://github.com/Arbaz-byte/PyPraxis/tree/master/0743-network-delay-time) |
 | [0973-k-closest-points-to-origin](https://github.com/Arbaz-byte/PyPraxis/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Arbaz-byte/PyPraxis/tree/master/1046-last-stone-weight) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Arbaz-byte/PyPraxis/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
@@ -370,6 +371,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0543-diameter-of-binary-tree](https://github.com/Arbaz-byte/PyPraxis/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Arbaz-byte/PyPraxis/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Arbaz-byte/PyPraxis/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/Arbaz-byte/PyPraxis/tree/master/0743-network-delay-time) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Arbaz-byte/PyPraxis/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -387,6 +389,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0322-coin-change](https://github.com/Arbaz-byte/PyPraxis/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Arbaz-byte/PyPraxis/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Arbaz-byte/PyPraxis/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/Arbaz-byte/PyPraxis/tree/master/0743-network-delay-time) |
 | [0994-rotting-oranges](https://github.com/Arbaz-byte/PyPraxis/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Arbaz-byte/PyPraxis/tree/master/1971-find-if-path-exists-in-graph) |
 ## DP on Trees
@@ -420,6 +423,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0210-course-schedule-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Arbaz-byte/PyPraxis/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Arbaz-byte/PyPraxis/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/Arbaz-byte/PyPraxis/tree/master/0743-network-delay-time) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Arbaz-byte/PyPraxis/tree/master/1971-find-if-path-exists-in-graph) |
 ## Backtracking
 |  |
@@ -519,4 +523,12 @@ Distributed under the MIT License. See the LICENSE file for more details.
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Arbaz-byte/PyPraxis/tree/master/0207-course-schedule) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Arbaz-byte/PyPraxis/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Arbaz-byte/PyPraxis/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
