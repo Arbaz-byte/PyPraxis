@@ -14,4 +14,7 @@ class Solution:
                     val += dp[i][j-1]
                 dp[i][j] = val
         return dp[m-1][n-1]
+
+        # Bottom up DP (Tabulation)
+        # Time : O(mn) and space : O(mn)
                 
