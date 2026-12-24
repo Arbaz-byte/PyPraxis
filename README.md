@@ -139,6 +139,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0045-jump-game-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Arbaz-byte/PyPraxis/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Arbaz-byte/PyPraxis/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/Arbaz-byte/PyPraxis/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Arbaz-byte/PyPraxis/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Arbaz-byte/PyPraxis/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arbaz-byte/PyPraxis/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -285,6 +286,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Arbaz-byte/PyPraxis/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Arbaz-byte/PyPraxis/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Arbaz-byte/PyPraxis/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0509-fibonacci-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0509-fibonacci-number) |
@@ -535,4 +537,8 @@ Distributed under the MIT License. See the LICENSE file for more details.
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Arbaz-byte/PyPraxis/tree/master/0743-network-delay-time) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Arbaz-byte/PyPraxis/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
