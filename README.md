@@ -40,6 +40,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0055-jump-game](https://github.com/Arbaz-byte/PyPraxis/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Arbaz-byte/PyPraxis/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Arbaz-byte/PyPraxis/tree/master/0057-insert-interval) |
+| [0064-minimum-path-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/Arbaz-byte/PyPraxis/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Arbaz-byte/PyPraxis/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arbaz-byte/PyPraxis/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -140,6 +141,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0053-maximum-subarray](https://github.com/Arbaz-byte/PyPraxis/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Arbaz-byte/PyPraxis/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Arbaz-byte/PyPraxis/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Arbaz-byte/PyPraxis/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Arbaz-byte/PyPraxis/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arbaz-byte/PyPraxis/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -413,6 +415,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/Arbaz-byte/PyPraxis/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Arbaz-byte/PyPraxis/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Arbaz-byte/PyPraxis/tree/master/0733-flood-fill) |
