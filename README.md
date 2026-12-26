@@ -157,6 +157,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0509-fibonacci-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/Arbaz-byte/PyPraxis/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/Arbaz-byte/PyPraxis/tree/master/0746-min-cost-climbing-stairs) |
+| [1143-longest-common-subsequence](https://github.com/Arbaz-byte/PyPraxis/tree/master/1143-longest-common-subsequence) |
 ## String
 |  |
 | ------- |
@@ -176,6 +177,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Arbaz-byte/PyPraxis/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/Arbaz-byte/PyPraxis/tree/master/0424-longest-repeating-character-replacement) |
 | [0647-palindromic-substrings](https://github.com/Arbaz-byte/PyPraxis/tree/master/0647-palindromic-substrings) |
+| [1143-longest-common-subsequence](https://github.com/Arbaz-byte/PyPraxis/tree/master/1143-longest-common-subsequence) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -544,4 +546,8 @@ Distributed under the MIT License. See the LICENSE file for more details.
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Arbaz-byte/PyPraxis/tree/master/0062-unique-paths) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Arbaz-byte/PyPraxis/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
