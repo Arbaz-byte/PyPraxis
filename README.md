@@ -67,6 +67,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0416-partition-equal-subset-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Arbaz-byte/PyPraxis/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/Arbaz-byte/PyPraxis/tree/master/0496-next-greater-element-i) |
+| [0518-coin-change-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Arbaz-byte/PyPraxis/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/Arbaz-byte/PyPraxis/tree/master/0621-task-scheduler) |
 | [0643-maximum-average-subarray-i](https://github.com/Arbaz-byte/PyPraxis/tree/master/0643-maximum-average-subarray-i) |
@@ -156,6 +157,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0416-partition-equal-subset-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Arbaz-byte/PyPraxis/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0509-fibonacci-number) |
+| [0518-coin-change-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0518-coin-change-ii) |
 | [0647-palindromic-substrings](https://github.com/Arbaz-byte/PyPraxis/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/Arbaz-byte/PyPraxis/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/Arbaz-byte/PyPraxis/tree/master/1143-longest-common-subsequence) |
@@ -476,10 +478,12 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | ------- |
 | [0322-coin-change](https://github.com/Arbaz-byte/PyPraxis/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0416-partition-equal-subset-sum) |
+| [0518-coin-change-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Arbaz-byte/PyPraxis/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0518-coin-change-ii) |
 ## Trie
 |  |
 | ------- |
