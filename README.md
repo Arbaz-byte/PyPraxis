@@ -298,6 +298,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/Arbaz-byte/PyPraxis/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Arbaz-byte/PyPraxis/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Arbaz-byte/PyPraxis/tree/master/0150-evaluate-reverse-polish-notation) |
