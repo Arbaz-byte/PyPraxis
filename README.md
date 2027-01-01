@@ -57,6 +57,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0213-house-robber-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Arbaz-byte/PyPraxis/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Arbaz-byte/PyPraxis/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0219-contains-duplicate-ii) |
 | [0221-maximal-square](https://github.com/Arbaz-byte/PyPraxis/tree/master/0221-maximal-square) |
 | [0238-product-of-array-except-self](https://github.com/Arbaz-byte/PyPraxis/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0239-sliding-window-maximum) |
@@ -97,6 +98,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0141-linked-list-cycle](https://github.com/Arbaz-byte/PyPraxis/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/Arbaz-byte/PyPraxis/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/Arbaz-byte/PyPraxis/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Arbaz-byte/PyPraxis/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Arbaz-byte/PyPraxis/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/Arbaz-byte/PyPraxis/tree/master/0424-longest-repeating-character-replacement) |
@@ -263,6 +265,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Arbaz-byte/PyPraxis/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0219-contains-duplicate-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Arbaz-byte/PyPraxis/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/Arbaz-byte/PyPraxis/tree/master/0643-maximum-average-subarray-i) |
