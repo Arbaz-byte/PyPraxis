@@ -61,6 +61,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0221-maximal-square](https://github.com/Arbaz-byte/PyPraxis/tree/master/0221-maximal-square) |
 | [0238-product-of-array-except-self](https://github.com/Arbaz-byte/PyPraxis/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Arbaz-byte/PyPraxis/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Arbaz-byte/PyPraxis/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Arbaz-byte/PyPraxis/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/Arbaz-byte/PyPraxis/tree/master/0303-range-sum-query-immutable) |
@@ -100,6 +101,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0217-contains-duplicate](https://github.com/Arbaz-byte/PyPraxis/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Arbaz-byte/PyPraxis/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Arbaz-byte/PyPraxis/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Arbaz-byte/PyPraxis/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/Arbaz-byte/PyPraxis/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/Arbaz-byte/PyPraxis/tree/master/0496-next-greater-element-i) |
@@ -114,6 +116,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0215-kth-largest-element-in-an-array](https://github.com/Arbaz-byte/PyPraxis/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Arbaz-byte/PyPraxis/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Arbaz-byte/PyPraxis/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/Arbaz-byte/PyPraxis/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Arbaz-byte/PyPraxis/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/Arbaz-byte/PyPraxis/tree/master/0435-non-overlapping-intervals) |
@@ -247,6 +250,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0035-search-insert-position](https://github.com/Arbaz-byte/PyPraxis/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Arbaz-byte/PyPraxis/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Arbaz-byte/PyPraxis/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Arbaz-byte/PyPraxis/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/Arbaz-byte/PyPraxis/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Arbaz-byte/PyPraxis/tree/master/0875-koko-eating-bananas) |
@@ -305,6 +309,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 | [0062-unique-paths](https://github.com/Arbaz-byte/PyPraxis/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Arbaz-byte/PyPraxis/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Arbaz-byte/PyPraxis/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0268-missing-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/Arbaz-byte/PyPraxis/tree/master/0973-k-closest-points-to-origin) |
 ## Monotonic Stack
@@ -465,6 +470,7 @@ Distributed under the MIT License. See the LICENSE file for more details.
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Arbaz-byte/PyPraxis/tree/master/0078-subsets) |
+| [0268-missing-number](https://github.com/Arbaz-byte/PyPraxis/tree/master/0268-missing-number) |
 ## Algorithm X
 |  |
 | ------- |
